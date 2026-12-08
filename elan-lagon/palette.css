@@ -1,0 +1,16 @@
+/* Lagon: pale aqua and deep teal, with an ink-blue accent. */
+:root {
+  --color-paper: oklch(99% 0.005 195);
+  --color-paper-2: oklch(95.5% 0.022 195);
+  --color-inverse: oklch(34% 0.07 205);
+  --color-ink: oklch(22% 0.02 200);
+  --color-ink-2: oklch(42% 0.02 200);
+  --color-inverse-ink: oklch(97% 0.01 195);
+  --color-inverse-ink-2: oklch(86% 0.045 195);
+  --color-link: oklch(42% 0.12 245);
+  --color-rule: oklch(90% 0.018 195);
+  --color-accent: oklch(47% 0.14 245);
+  --color-accent-hover: oklch(41% 0.13 245);
+  --color-accent-ink: oklch(99% 0 0);
+  --color-focus: oklch(47% 0.14 245);
+}

@@ -1,0 +1,16 @@
+/* Terre: olive green on warm paper, with a terracotta accent. */
+:root {
+  --color-paper: oklch(97.5% 0.012 95);
+  --color-paper-2: oklch(93.5% 0.025 110);
+  --color-inverse: oklch(30% 0.045 125);
+  --color-ink: oklch(24% 0.025 120);
+  --color-ink-2: oklch(43% 0.03 120);
+  --color-inverse-ink: oklch(96% 0.015 95);
+  --color-inverse-ink-2: oklch(84% 0.04 110);
+  --color-link: oklch(42% 0.08 130);
+  --color-rule: oklch(88% 0.02 110);
+  --color-accent: oklch(52% 0.14 40);
+  --color-accent-hover: oklch(46% 0.13 40);
+  --color-accent-ink: oklch(99% 0.005 90);
+  --color-focus: oklch(52% 0.14 40);
+}
